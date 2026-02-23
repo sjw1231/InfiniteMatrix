@@ -1,0 +1,9 @@
+.idea/
+.vs/
+.vsconfig
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Demo/
+Demo.zip
